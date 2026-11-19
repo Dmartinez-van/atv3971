@@ -1,0 +1,6 @@
+# Streamlit settings used both locally and on Render.
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
