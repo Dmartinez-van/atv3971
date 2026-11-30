@@ -30,7 +30,6 @@ python -m venv .venv
 | `images/` | A cropped real log from the EGS Collab dataset (CC BY 4.0, see `references.md`). |
 | `dsp.py` | All the signal maths. No UI code. |
 | `model.py` | A made-up stretch of borehole (layers, fractures, a vug) and its ideal image log. |
-| `presentation_script.md` | A spoken demo script, under 5 minutes, with click cues. |
 | `references.md` | All sources. Shown in the app's References section. |
 | `check_dsp.py` | Checks my convolution and DFT against NumPy, plus the echo timing and the window side lobes. |
 
