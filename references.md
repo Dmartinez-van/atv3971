@@ -13,7 +13,21 @@
 - Society of Petroleum Engineers. *Borehole Imaging*. PetroWiki. https://petrowiki.spe.org/Borehole_imaging
 - Crain, E. R. *Fracture Identification from Image Logs*. Crain's Petrophysical Handbook. https://spec2000.net/fracture-location-from-logs/fractured-reservoirs-image-log-methods.htm
 
-**Images (all public domain, U.S. Geological Survey)**
+**Why use a televiewer: geology and construction**
+
+- Gwynn, X. P., Brown, M. C., & Mohr, P. J. (2013). Combined use of traditional core logging and televiewer imaging for practical geotechnical data collection. In P. M. Dight (Ed.), *Slope Stability 2013*. Australian Centre for Geomechanics. https://doi.org/10.36487/ACG_rep/1308_13_Mohr
+- Thomas, R. D. H., Neilsen, J. M., Wilson, H. F., & Lamb, P. (2015). Structural interpretation from Televiewer surveys. In P. M. Dight (Ed.), *FMGM 2015*. Australian Centre for Geomechanics. https://doi.org/10.36487/ACG_rep/1508_53_Thomas
+- Fowler, M. J., & Weir, F. M. (2008). The use of borehole breakout for geotechnical investigation of an open pit mine. In Y. Potvin et al. (Eds.), *SHIRMS 2008*. Australian Centre for Geomechanics. https://doi.org/10.36487/ACG_repo/808_61
+- Williams, J. H., & Johnson, C. D. (2004). Acoustic and optical borehole-wall imaging for fractured-rock aquifer studies. *Journal of Applied Geophysics*. https://pubs.usgs.gov/publication/70027686
+- U.S. EPA. *Borehole Optical Televiewer (OTV)*. Environmental Geophysics. https://epa.gov/environmental-geophysics/borehole-optical-televiewer-otv
+- Payne, J. D., & Pasley, N. K. (2021). *Fracture and bedding plane analysis of bedrock beneath Bull Shoals Dam using acoustic and optical televiewer* [Data release]. U.S. Geological Survey. https://doi.org/10.5066/P9IOIPSI
+- Eberhardt, E. (2017). *Lecture 4: Kinematic Analysis*, EOSC 433, University of British Columbia (planar sliding criteria from Wyllie & Mah, 2004, *Rock Slope Engineering*). https://www.eoas.ubc.ca/courses/eosc433/lecture-material/L4-KinematicAnalysis.pdf
+
+**Real log data (CC BY 4.0)**
+
+- Schwering, P. (2018). *EGS Collab Experiment 1: Wireline Geophysical Well Logs* [Data set]. Geothermal Data Repository, Lawrence Berkeley National Laboratory. https://doi.org/10.15121/2350797. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The image on the "Why use it?" page is from `E1-I_ATV_Compare_125-131ft.png`, cropped (some tracks and the header removed) and resized.
+
+**USGS images (all public domain, U.S. Geological Survey)**
 
 - U.S. Geological Survey, Virginia and West Virginia Water Science Center. (2020). *Borehole Geophysics* [photograph: preparing an acoustic televiewer, Monroe County, WV]. https://www.usgs.gov/media/images/borehole-geophysics
 - U.S. Geological Survey, New York Water Science Center. (2000). *Geophysical logs: Acoustic-televiewer logs* [image]. https://www.usgs.gov/media/images/geophysical-logs-acoustic-televiewer-logs

@@ -22,9 +22,12 @@ python -m venv .venv
 
 | File | What it does |
 |---|---|
-| `app.py` | Starting point: sets up the two pages and the top navigation. |
+| `app.py` | Starting point: sets up the four pages and the top navigation. |
 | `simulator.py` | **Simulator** page: controls, borehole cross-section, the four signal steps. |
 | `instrument.py` | **The instrument** page: what an ATV is, its components, deployment, example logs. |
+| `math_steps.py` | **The math** page: the signal chain in 20 small steps, with a 5-step talk version. |
+| `why_atv.py` | **Why use it?** page: the problems an ATV helps with, how it compares with other methods, and a real example. |
+| `images/` | A cropped real log from the EGS Collab dataset (CC BY 4.0, see `references.md`). |
 | `dsp.py` | All the signal maths. No UI code. |
 | `model.py` | A made-up stretch of borehole (layers, fractures, a vug) and its ideal image log. |
 | `presentation_script.md` | A spoken demo script, under 5 minutes, with click cues. |
